@@ -1,21 +1,71 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <vmap:VMAP xmlns:vmap="http://www.iab.net/videosuite/vmap" version="1.0">
+  <!-- Plays immediately when the viewer opens the TV channel -->
   <vmap:AdBreak timeOffset="start" breakType="linear" breakId="preroll-1">
-    <vmap:AdSource id="preroll-ad-1" allowMultipleAds="false" followRedirects="true">
+    <vmap:AdSource id="preroll-ad-1" allowMultipleAds="true" followRedirects="true">
       <vmap:AdTagURI templateType="vast3">
         <![CDATA[https://funny-tooth.com/d.miFyzIdPGpNQvCZ_GOUw/geUm/9JunZjU/lRkiPsTxchz/N/zoMmxMO/DekoteNKztMt3oMEzDEN5vMyyVZKsAaUWf1DpRdUDJ0xxr]]>
       </vmap:AdTagURI>
     </vmap:AdSource>
   </vmap:AdBreak>
-  <vmap:AdBreak timeOffset="50%" breakType="linear" breakId="midroll-1">
-    <vmap:AdSource id="midroll-ad-1" allowMultipleAds="false" followRedirects="true">
+
+  <!-- Commercial Break 1: After 15 minutes of watching -->
+  <vmap:AdBreak timeOffset="00:15:00" breakType="linear" breakId="midroll-1">
+    <vmap:AdSource id="midroll-ad-1" allowMultipleAds="true" followRedirects="true">
       <vmap:AdTagURI templateType="vast3">
         <![CDATA[https://funny-tooth.com/d.miFyzIdPGpNQvCZ_GOUw/geUm/9JunZjU/lRkiPsTxchz/N/zoMmxMO/DekoteNKztMt3oMEzDEN5vMyyVZKsAaUWf1DpRdUDJ0xxr]]>
       </vmap:AdTagURI>
     </vmap:AdSource>
   </vmap:AdBreak>
-  <vmap:AdBreak timeOffset="end" breakType="linear" breakId="postroll-1">
-    <vmap:AdSource id="postroll-ad-1" allowMultipleAds="false" followRedirects="true">
+
+  <!-- Commercial Break 2: After 30 minutes of watching -->
+  <vmap:AdBreak timeOffset="00:30:00" breakType="linear" breakId="midroll-2">
+    <vmap:AdSource id="midroll-ad-2" allowMultipleAds="true" followRedirects="true">
+      <vmap:AdTagURI templateType="vast3">
+        <![CDATA[https://funny-tooth.com/d.miFyzIdPGpNQvCZ_GOUw/geUm/9JunZjU/lRkiPsTxchz/N/zoMmxMO/DekoteNKztMt3oMEzDEN5vMyyVZKsAaUWf1DpRdUDJ0xxr]]>
+      </vmap:AdTagURI>
+    </vmap:AdSource>
+  </vmap:AdBreak>
+
+  <!-- Commercial Break 3: After 45 minutes of watching -->
+  <vmap:AdBreak timeOffset="00:45:00" breakType="linear" breakId="midroll-3">
+    <vmap:AdSource id="midroll-ad-3" allowMultipleAds="true" followRedirects="true">
+      <vmap:AdTagURI templateType="vast3">
+        <![CDATA[https://funny-tooth.com/d.miFyzIdPGpNQvCZ_GOUw/geUm/9JunZjU/lRkiPsTxchz/N/zoMmxMO/DekoteNKztMt3oMEzDEN5vMyyVZKsAaUWf1DpRdUDJ0xxr]]>
+      </vmap:AdTagURI>
+    </vmap:AdSource>
+  </vmap:AdBreak>
+
+  <!-- Commercial Break 4: After 1 hour of watching -->
+  <vmap:AdBreak timeOffset="01:00:00" breakType="linear" breakId="midroll-4">
+    <vmap:AdSource id="midroll-ad-4" allowMultipleAds="true" followRedirects="true">
+      <vmap:AdTagURI templateType="vast3">
+        <![CDATA[https://funny-tooth.com/d.miFyzIdPGpNQvCZ_GOUw/geUm/9JunZjU/lRkiPsTxchz/N/zoMmxMO/DekoteNKztMt3oMEzDEN5vMyyVZKsAaUWf1DpRdUDJ0xxr]]>
+      </vmap:AdTagURI>
+    </vmap:AdSource>
+  </vmap:AdBreak>
+
+  <!-- Commercial Break 5: After 1 hour 20 minutes of watching -->
+  <vmap:AdBreak timeOffset="01:20:00" breakType="linear" breakId="midroll-5">
+    <vmap:AdSource id="midroll-ad-5" allowMultipleAds="true" followRedirects="true">
+      <vmap:AdTagURI templateType="vast3">
+        <![CDATA[https://funny-tooth.com/d.miFyzIdPGpNQvCZ_GOUw/geUm/9JunZjU/lRkiPsTxchz/N/zoMmxMO/DekoteNKztMt3oMEzDEN5vMyyVZKsAaUWf1DpRdUDJ0xxr]]>
+      </vmap:AdTagURI>
+    </vmap:AdSource>
+  </vmap:AdBreak>
+
+  <!-- Commercial Break 6: After 1 hour 40 minutes of watching -->
+  <vmap:AdBreak timeOffset="01:40:00" breakType="linear" breakId="midroll-6">
+    <vmap:AdSource id="midroll-ad-6" allowMultipleAds="true" followRedirects="true">
+      <vmap:AdTagURI templateType="vast3">
+        <![CDATA[https://funny-tooth.com/d.miFyzIdPGpNQvCZ_GOUw/geUm/9JunZjU/lRkiPsTxchz/N/zoMmxMO/DekoteNKztMt3oMEzDEN5vMyyVZKsAaUWf1DpRdUDJ0xxr]]>
+      </vmap:AdTagURI>
+    </vmap:AdSource>
+  </vmap:AdBreak>
+
+  <!-- Commercial Break 7: After 2 hours of watching -->
+  <vmap:AdBreak timeOffset="02:00:00" breakType="linear" breakId="midroll-7">
+    <vmap:AdSource id="midroll-ad-7" allowMultipleAds="true" followRedirects="true">
       <vmap:AdTagURI templateType="vast3">
         <![CDATA[https://funny-tooth.com/d.miFyzIdPGpNQvCZ_GOUw/geUm/9JunZjU/lRkiPsTxchz/N/zoMmxMO/DekoteNKztMt3oMEzDEN5vMyyVZKsAaUWf1DpRdUDJ0xxr]]>
       </vmap:AdTagURI>

@@ -19,12 +19,11 @@
   <p><strong>Challenge World: Connectgold</strong> ("we," "our," or "the app") is published by <strong>ConnectgoldEnterprise</strong>, operator of <a href="https://chyke.online">https://chyke.online</a>. This Privacy Policy explains how information is collected, used, stored, and protected when you play Challenge World: Connectgold on Windows desktop via the Microsoft Store.</p>
 
   <h2>Information We Collect</h2>
-  <p>Challenge World: Connectgold collects or processes only the information needed to operate the game, protect save integrity, support optional cloud backups, and provide Store features:</p>
+  <p>Challenge World: Connectgold collects or processes only the information needed to operate the game, protect save integrity, support local Windows backups, and provide Store features:</p>
   <ul>
-    <li><strong>Game Progress &amp; Local Preferences:</strong> Current level (up to Level 2000), scores, Daily Challenge streaks, lives, coins, Hammer Boost inventory, audio/display preferences, and an anonymous randomly generated Player ID and referral code stored locally on your Windows device.</li>
-    <li><strong>Optional Google Sign-In for Google Drive Cloud Save:</strong> If you choose to connect Google Drive Cloud Save, the app signs you in through your system browser using OAuth 2.0 (PKCE) with the restricted <code>https://www.googleapis.com/auth/drive.appdata</code> scope only. This grants access solely to a hidden application-specific folder in your Google Drive to save and restore your game backup file (<code>goldworld_progress_backup.xml</code>). We do not access, read, or modify any of your other Google Drive files, contacts, or personal account data.</li>
+    <li><strong>Game Progress &amp; Local Windows Storage:</strong> Current level (up to Level 2000), scores, Daily Challenge streaks, lives, coins, Hammer Boost inventory, audio/display preferences, and an anonymous randomly generated Player ID and referral code stored locally on your Windows device (including optional HMAC-SHA256 signed XML backups saved inside your local Windows AppData folder).</li>
     <li><strong>In-App Purchases &amp; Subscriptions (Microsoft Store):</strong> Entitlement and license status for optional in-app items (such as the Gold Pro VIP Pass subscription and Royal Gold Chest pack). All billing and payment transactions are processed directly by Microsoft Store; we never receive or store your payment card or financial details.</li>
-    <li><strong>Advertising Data (Liftoff Monetize):</strong> For non-VIP players, Liftoff Monetize may collect technical device/network data, ad impressions, and rewarded or interstitial ad completion events to serve and measure advertisements. Players with an active Gold Pro VIP Pass enjoy ad-free play.</li>
+    <li><strong>Advertising Data (AdsJumbo):</strong> For non-VIP players, AdsJumbo may process technical device/network data, ad impressions, and rewarded or interstitial ad completion events to serve and measure advertisements inside Windows WebView2. Players with an active Gold Pro VIP Pass enjoy ad-free play.</li>
     <li><strong>Analytics &amp; App Integrity (Amplitude &amp; Firebase App Check):</strong> Gameplay events, screen views, session diagnostics, app version, Windows OS/hardware descriptors, and app attestation tokens used to diagnose crashes, improve level balance, and prevent tampering.</li>
     <li><strong>Local Device Features:</strong> Optional Windows local notifications (Daily Challenge reminders) and optional Windows Hello / biometric authentication prompts to protect sensitive actions such as resetting progress. Biometric verification is performed entirely by Windows locally; the app never receives or stores biometric data.</li>
   </ul>
@@ -32,22 +31,18 @@
   <h2>How We Use Information</h2>
   <ul>
     <li>Operate core Match-3 gameplay, track Daily Challenge streaks, and save progress locally up to Level 2000.</li>
-    <li>Back up and restore your signed game progress file in your private Google Drive app-data folder when you explicitly enable Google Drive Cloud Save.</li>
+    <li>Create and restore HMAC-SHA256 signed local progress backups inside your Windows Local AppData folder when requested.</li>
     <li>Verify and restore Microsoft Store purchases and Gold Pro VIP Pass subscriptions.</li>
-    <li>Display rewarded and interstitial advertisements via Liftoff Monetize for non-VIP accounts and award earned in-game coins.</li>
+    <li>Display rewarded and interstitial advertisements via AdsJumbo for non-VIP accounts and award earned in-game coins upon verified completion.</li>
     <li>Analyze gameplay performance, stability, and security integrity using Amplitude and Firebase App Check.</li>
     <li>Respond to player support requests initiated by you via email or WhatsApp.</li>
   </ul>
-
-  <h2>Google API Services User Data Policy (Limited Use)</h2>
-  <p>Challenge World: Connectgold's use and transfer of information received from Google APIs adheres strictly to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements. Google Drive access is limited exclusively to storing and restoring your personal Challenge World: Connectgold backup file inside the private <code>appDataFolder</code> and is never used for advertising, profiling, or sale to third parties.</p>
 
   <h2>Third-Party Services</h2>
   <p>Challenge World: Connectgold integrates trusted third-party services governed by their respective privacy policies:</p>
   <ul>
     <li><strong>Microsoft Store &amp; Windows Platform Services:</strong> App distribution, in-app purchases, subscriptions, updates, and ratings (<a href="https://privacy.microsoft.com/privacystatement">https://privacy.microsoft.com/privacystatement</a>)</li>
-    <li><strong>Google Drive API &amp; Google OAuth 2.0:</strong> Optional user-initiated cloud save backup and restore (<a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a>)</li>
-    <li><strong>Liftoff Monetize:</strong> Rewarded and interstitial desktop advertising (<a href="https://liftoff.io/privacy-policy/">https://liftoff.io/privacy-policy/</a>)</li>
+    <li><strong>AdsJumbo:</strong> Rewarded and interstitial Windows desktop advertising (<a href="https://adsjumbo.com/privacy">https://adsjumbo.com/privacy</a>)</li>
     <li><strong>Amplitude:</strong> Product analytics and gameplay diagnostics (<a href="https://amplitude.com/privacy">https://amplitude.com/privacy</a>)</li>
     <li><strong>Firebase Core &amp; App Check (Google):</strong> App configuration and integrity verification (<a href="https://firebase.google.com/support/privacy">https://firebase.google.com/support/privacy</a>)</li>
   </ul>
@@ -56,11 +51,11 @@
   <p>Challenge World: Connectgold does not knowingly collect personal information directly from children under 13 (or the applicable age of digital consent in your jurisdiction). When minor account restrictions are enabled, in-app purchases are automatically disabled. If you believe a child has provided personal information to us, please contact us so we can promptly delete it.</p>
 
   <h2>Data Storage, Retention &amp; Security</h2>
-  <p>Gameplay progress is stored locally on your Windows PC and protected with cryptographic integrity signatures (HMAC-SHA256). OAuth tokens for Google Drive Cloud Save are stored locally in your Windows secure credential vault and cleared immediately when you sign out. All network communications use HTTPS/TLS encryption. Analytics and ad telemetry are retained by our third-party providers only as long as required to deliver their services and meet legal obligations.</p>
+  <p>Gameplay progress and optional XML backups are stored locally on your Windows PC and protected with cryptographic integrity signatures (HMAC-SHA256). All network communications use HTTPS/TLS encryption. Analytics and ad telemetry are retained by our third-party providers only as long as required to deliver their services and meet legal obligations.</p>
 
   <h2>Your Choices &amp; Controls</h2>
   <ul>
-    <li><strong>Disconnect Google Drive:</strong> Sign out of Google at any time in <em>Settings</em> or the <em>Fluent Desktop Hub</em>, or revoke access from your Google Account security settings (<a href="https://myaccount.google.com/permissions">https://myaccount.google.com/permissions</a>).</li>
+    <li><strong>Manage Local Windows Backups:</strong> Open or delete your local backup folder at any time from <em>Settings &rarr; Open Windows Save Folder</em> or the <em>Fluent Desktop Hub &rarr; Local Storage</em>.</li>
     <li><strong>Reset or Delete Local Data:</strong> Use <em>Reset Local Progress</em> in Settings or uninstall Challenge World: Connectgold from Windows Settings to remove locally stored data.</li>
     <li><strong>Manage Subscriptions:</strong> View, manage, or cancel your Gold Pro VIP Pass at any time in your Microsoft Account (<a href="https://account.microsoft.com/services">https://account.microsoft.com/services</a>).</li>
     <li><strong>Notifications &amp; Privacy Controls:</strong> Toggle Daily Challenge reminders and local security settings directly inside the app or Windows Settings.</li>
